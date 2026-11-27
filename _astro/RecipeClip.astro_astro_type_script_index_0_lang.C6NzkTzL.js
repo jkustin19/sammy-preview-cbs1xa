@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./dom.52K0BtLl.js";var n=t(`[data-js="clip"]`);if(n.length&&!e()&&`IntersectionObserver`in window){let e=new IntersectionObserver(e=>{for(let t of e){let e=t.target;t.isIntersecting?e.play().catch(()=>{}):e.pause()}});n.forEach(t=>e.observe(t))}

@@ -1,0 +1,1 @@
+import{n as e,t}from"./dom.52K0BtLl.js";import"./buy.SdP7bBIP.js";var n=t(`[data-js="buybar"]`),r=e(`[data-js="buy-inline"]`);if(n&&r.length&&`IntersectionObserver`in window){let e=new Set,t=new IntersectionObserver(t=>{for(let n of t)n.isIntersecting?e.add(n.target):e.delete(n.target);n.classList.toggle(`is-off`,e.size>0)});r.forEach(e=>t.observe(e))}

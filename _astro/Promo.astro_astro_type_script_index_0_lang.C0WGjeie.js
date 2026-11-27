@@ -1,0 +1,1 @@
+import{a as e,t}from"./dom.52K0BtLl.js";var n=t(`[data-js="promo"]`);n&&(e.get(`sc-promo-closed`)&&(n.hidden=!0),t(`[data-js="promo-close"]`,n)?.addEventListener(`click`,()=>{n.hidden=!0,e.set(`sc-promo-closed`,`1`)}));

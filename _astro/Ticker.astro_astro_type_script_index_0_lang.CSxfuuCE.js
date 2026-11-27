@@ -1,0 +1,1 @@
+import{n as e}from"./dom.52K0BtLl.js";for(let t of e(`.ticker`))t.addEventListener(`click`,()=>t.toggleAttribute(`data-paused`));

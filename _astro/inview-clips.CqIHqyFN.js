@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./dom.52K0BtLl.js";var n=navigator.connection?.saveData,r=t(`video[data-js="inview-clip"]:not([data-inview])`);if(r.length&&!e()&&!n&&`IntersectionObserver`in window){let e=new IntersectionObserver(e=>{for(let t of e){let e=t.target;t.isIntersecting?e.play().catch(()=>{}):e.pause()}},{threshold:.5});for(let t of r)t.dataset.inview=``,e.observe(t)}

@@ -1,0 +1,1 @@
+var e=(e,t=document)=>t.querySelector(e),t=(e,t=document)=>[...t.querySelectorAll(e)];function n(e){return{get:t=>{try{return e().getItem(t)}catch{return null}},set:(t,n)=>{try{e().setItem(t,n)}catch{}}}}var r=n(()=>window.localStorage),i=n(()=>window.sessionStorage),a=()=>window.matchMedia(`(prefers-reduced-motion: reduce)`).matches;export{i as a,a as i,t as n,r,e as t};
